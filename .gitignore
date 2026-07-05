@@ -1,0 +1,13 @@
+# 原始下載資料（fetch_data.py 可重抓，約 8MB）
+data/raw/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# TDX 憑證（環境變數為主，防止誤存檔）
+.env
